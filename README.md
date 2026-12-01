@@ -2,7 +2,7 @@
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B_CE-c8102e?style=flat)](https://www.credly.com/badges/fcb8044e-57a5-4f50-805d-3d18c32b8800/public_url)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-![Skills](https://skillicons.dev/icons?i=python,aws,terraform,linux,windows,bash,git,docker,obsidian,pycharm)
+![Skills](https://skillicons.dev/icons?i=python,aws,terraform,linux,windows,bash,git,docker,ansible,kubernetes)
 
 ### Featured projects
 - **PyProbe**: Python IP probing tool with structured, readable output (WIP)
